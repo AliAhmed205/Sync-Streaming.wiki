@@ -1,6 +1,6 @@
 ## <img width="2%" src="https://github.com/AliAhmed205/API-2324/assets/118130116/cf252a28-4e82-4b45-b3d5-4b2564c2614f">  Routes 
  
-<p>Using the app.get() method, I've defined routes for different functionalities. The root route (/) serves as the homepage, while routes like /paramount, /sony, and /disney display movies from specific studios. The /results/search route handles search queries and displays corresponding results. Additionally, the /detail/:movie_id route dynamically fetches and renders detailed information about a specific movie based on its ID. Each route utilizes res.render() to render EJS views, providing users with an engaging browsing experience. Overall, this setup establishes the server's structure and defines routes to serve different pages of the movie-related web application.</p>
+<p>Using the app.get() method, I've defined routes for different functionalities. The root route (/) serves as the homepage, while future routes like /paramount, /sony, and /disney display movies from specific studios. The /results/search route handles search queries and displays corresponding results. Additionally, the /detail/:movie_id route dynamically fetches and renders detailed information about a specific movie based on its ID. Each route utilizes res.render() to render EJS views, providing users with an engaging browsing experience. Overall, this setup establishes the server's structure and defines routes to serve different pages of the movie-related web application.</p>
  
 
 ```JS
