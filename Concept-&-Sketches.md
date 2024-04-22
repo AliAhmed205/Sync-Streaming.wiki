@@ -41,12 +41,31 @@ Resources
 
 <img width="644" alt="Scherm­afbeelding 2024-04-22 om 23 59 24" src="https://github.com/AliAhmed205/API-2324/assets/118130116/8793f46d-62b2-45db-be2d-5e0119ea6488">
 
+### Studio-Filtering functionality flow 
 
-### Search Functionality flow 
+<p>This flow offers users the opportunity to discover movies by exploring the catalog of a particular studio. Whether driven by curiosity to explore the offerings of different studios or simply seeking a specific movie, users can navigate directly to their preferred studio's collection. This streamlined approach ensures that users can easily locate and enjoy their favorite films without the distraction of other studio options. The question-mark indicates that I'm still deciding on what I wanna implement as a special feature that separates my web app from other standard streaming services.</p> 
+
+<img width="738" alt="Scherm­afbeelding 2024-04-23 om 00 14 35" src="https://github.com/AliAhmed205/API-2324/assets/118130116/136aad75-0e4d-4730-8f68-e774bb9ba149">
+
+
+### Search functionality flow 
 <p>
 In the flow below, you can see how I plan to develop the search functionality. In the top right corner, the user will find the classic magnifying glass icon to begin searching. Then, I intend to use JavaScript to make this functionality work with my server. The user can search for movies using any terms. Subsequently, a number of results will be displayed along with their respective release years. The user makes their choice, which will eventually lead them to the detail page of the movie, including both a "play" button to start the movie and a "trailer" button, to watch its linked trailer from the database.
 <p>
 
 <img width="1419" alt="Scherm­afbeelding 2024-04-22 om 23 33 29" src="https://github.com/AliAhmed205/API-2324/assets/118130116/16cc04f9-5cff-484b-80ff-cd4726322382">
+</p>
+
+
+## EJS Hi-Fi Sketches 
+
+<p>Following feedback from Declan, I received the green light to commence designing the static pages. At this stage, no data or API integration is being implemented. My priority is establishing the framework and layout before proceeding further.</p>
+
+
+<p>
+<img width="316" alt="Scherm­afbeelding 2024-04-23 om 00 55 38" src="https://github.com/AliAhmed205/API-2324/assets/118130116/0dac40b6-30f9-4935-b966-b8c2f7839b26">
+<img width="316" alt="Scherm­afbeelding 2024-04-23 om 00 55 33" src="https://github.com/AliAhmed205/API-2324/assets/118130116/626426ca-101d-4248-8608-b2742f05c1db">
+
+<img width="314" alt="Scherm­afbeelding 2024-04-23 om 01 07 30" src="https://github.com/AliAhmed205/API-2324/assets/118130116/f052fece-8848-4db4-80fb-b1a9efbf7ef5">
 </p>
 
