@@ -28,13 +28,25 @@ Our performance will be assessed based on three criteria: project, functionality
 <b>Week 4</b> - Enhance & Wrap Up: Final individual questions and evaluation discussions.
 Resources
 
-For server-side rendering, we can utilize TinyHttp or Express, while LiquidJS or EJS are suitable for templating. Vite can be employed for build tooling (CSS and JS), although we are free to choose our own technologies as long as we can explain why we have chosen them and avoid using frameworks such as React, Vue, Svelte, Angular, etc.
+<p>For server-side rendering, we can utilize Express, LiquidJS or EJS are suitable for templating. Vite can be employed for build tooling (CSS and JS), although we are free to choose our own technologies as long as we can explain why we have chosen them and avoid using frameworks such as React, Vue, Svelte, Angular, etc.</p>
 
 
 ## Sketches 
 
+<p>After the briefing, I started creating wireframes in Figma. I looked at existing streaming services like Netflix and Disney+. What strikes me is the simplicity of both apps. The design looks clean, and I understand that the emphasis is more on the content offered rather than the styling. Nevertheless, I want to try adding something unique to my app. Of course, I need to start with the traditional home screen where the standard recommendations are given. Below, you can see a few wireframes, regarding user states and functionalities.</p>
+
+### Standard Functionality flow 
+
+<p>The quickest flow involves selecting a featured movie directly from the Sync home screen. The homepage offers two categories (aside from movie studios) for the user: <b>Trending</b> and <b>Popular</b>. These options ensure users receive relevant results that are highly significant in pop culture movie media.</p> 
+
+<img width="644" alt="Scherm­afbeelding 2024-04-22 om 23 59 24" src="https://github.com/AliAhmed205/API-2324/assets/118130116/8793f46d-62b2-45db-be2d-5e0119ea6488">
+
+
+### Search Functionality flow 
 <p>
-<img width="860" alt="Scherm­afbeelding 2024-04-22 om 17 50 27" src="https://github.com/AliAhmed205/API-2324/assets/118130116/bbf06f7d-a48e-41cd-851c-5f2e11d6ec78">
+In the flow below, you can see how I plan to develop the search functionality. In the top right corner, the user will find the classic magnifying glass icon to begin searching. Then, I intend to use JavaScript to make this functionality work with my server. The user can search for movies using any terms. Subsequently, a number of results will be displayed along with their respective release years. The user makes their choice, which will eventually lead them to the detail page of the movie, including both a "play" button to start the movie and a "trailer" button, to watch its linked trailer from the database.
+<p>
 
-
+<img width="1419" alt="Scherm­afbeelding 2024-04-22 om 23 33 29" src="https://github.com/AliAhmed205/API-2324/assets/118130116/16cc04f9-5cff-484b-80ff-cd4726322382">
 </p>
+
