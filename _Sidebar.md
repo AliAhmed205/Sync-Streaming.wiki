@@ -12,7 +12,7 @@
 
 * [Server & Templating](https://github.com/AliAhmed205/API-2324/wiki/Server-and-Templating)
 * [Routes](https://github.com/AliAhmed205/API-2324/wiki/Routing) 
-* [Search Function](https://github.com/AliAhmed205/API-2324/wiki/Concept-&-Sketches) 
+* [Search Function](https://github.com/AliAhmed205/API-2324/wiki/Search-Function) 
 * [Page transition](https://github.com/AliAhmed205/API-2324/wiki/Concept-&-Sketches) 
 
 
