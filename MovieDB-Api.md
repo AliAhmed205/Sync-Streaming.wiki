@@ -2,6 +2,9 @@
 
 <p>
 I decided to integrate The Movie Database (TMDB) API into my project due to its comprehensive database and strong international focus. TMDB's extensive collection of movie and TV data, coupled with its user-friendly interface, makes it an ideal choice for providing rich metadata and imagery for my application. Additionally, TMDB's active community and reliable platform provide assurance that the data accessed through the API is accurate and up-to-date. Its versatility in supporting multiple languages and its widespread use across 180 countries further solidified my decision, as it ensures that my project can cater to a diverse global audience. Overall, TMDB's combination of robust features, global reach, and trusted reputation made it the perfect API solution for my project's needs.</p> 
+<img width="1510" alt="Scherm­afbeelding 2024-04-23 om 01 26 01" src="https://github.com/AliAhmed205/API-2324/assets/118130116/6dba86a7-bbde-499b-977b-e52ee6dfb811">
+
+
 
 ### Studios-Filter Function
 
