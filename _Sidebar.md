@@ -11,7 +11,7 @@
 ### <img width="5%" src="https://github.com/AliAhmed205/API-2324/assets/118130116/3719d39f-1cbf-4352-a16a-e16de06fe970"> Week 2 
 
 * [Server & Templating](https://github.com/AliAhmed205/API-2324/wiki/Server-and-Templating)
-* [Routes](https://github.com/AliAhmed205/API-2324/wiki/Concept-&-Sketches) 
+* [Routes](https://github.com/AliAhmed205/API-2324/wiki/Routing) 
 * [Search Function](https://github.com/AliAhmed205/API-2324/wiki/Concept-&-Sketches) 
 * [Page transition](https://github.com/AliAhmed205/API-2324/wiki/Concept-&-Sketches) 
 
