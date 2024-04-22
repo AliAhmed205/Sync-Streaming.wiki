@@ -29,3 +29,12 @@ Our performance will be assessed based on three criteria: project, functionality
 Resources
 
 For server-side rendering, we can utilize TinyHttp or Express, while LiquidJS or EJS are suitable for templating. Vite can be employed for build tooling (CSS and JS), although we are free to choose our own technologies as long as we can explain why we have chosen them and avoid using frameworks such as React, Vue, Svelte, Angular, etc.
+
+
+## Sketches 
+
+<p>
+<img width="860" alt="Scherm­afbeelding 2024-04-22 om 17 50 27" src="https://github.com/AliAhmed205/API-2324/assets/118130116/bbf06f7d-a48e-41cd-851c-5f2e11d6ec78">
+
+
+</p>
