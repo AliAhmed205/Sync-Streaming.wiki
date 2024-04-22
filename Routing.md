@@ -20,22 +20,7 @@ app.set('views', 'views');
 app.get('/', (req, res) => {
   res.render('index.ejs');
 });
- 
-// Paramount Route
-app.get('/paramount', (req, res) => {
-  res.render('paramount.ejs');
-});
- 
-// Sony Route
-app.get('/sony', (req, res) => {
-  res.render('sony.ejs');
-});
- 
-// Disney Route
-app.get('/disney', (req, res) => {
-  res.render('disney.ejs');
-});
- 
+
 // Search Results Route
 app.get('/results/search', (req, res) => {
   res.render('results.ejs');
