@@ -2,9 +2,9 @@
 <br>
 <br>
 
-<p>I've been assigned the task to explore the power of the web and learn how to develop (mobile) web apps that are as attractive as native mobile apps. This assignment aims to deepen my understanding of the capabilities offered by the web, thanks to its open nature and wide availability. Throughout this four-week course, I'll focus on creating a server-side rendered application and gradually enhancing the user experience using various web APIs. Upon completion of this course, I expect to be proficient in developing server-side rendered applications, designing engaging user experiences, and having a broader understanding of the web and its capabilities.
+<p>I'm tasked with exploring the power of the web by developing (mobile) web apps that rival native apps in appeal. Over this four-week course, I’ll build a server-side rendered app, enhancing the user experience with various web APIs. By the end, I aim to be skilled in server-side rendering, designing engaging user experiences, and understanding web capabilities.
 
-For the assignment, I'll be developing a web application based on a common app concept, such as a streaming platform, a doom-scroll app, a chat application, or any other idea that piques my interest. This assignment provides me with the opportunity to be creative and develop something that personally resonates with me.</p>
+For the project, I’ll create a web app based on a popular concept—like a streaming platform, chat app, or any idea that sparks my interest—allowing me to be creative and build something meaningful to me.</p>
 
 ### Assignment Expansion and Evaluation Criteria
 
