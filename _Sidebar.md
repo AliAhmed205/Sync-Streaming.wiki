@@ -1,7 +1,7 @@
 ## <img width="6%" src="https://github.com/AliAhmed205/API-2324/assets/118130116/3719d39f-1cbf-4352-a16a-e16de06fe970"> Progess Log
 
 ### <img width="5%" src="https://github.com/AliAhmed205/API-2324/assets/118130116/3719d39f-1cbf-4352-a16a-e16de06fe970"> Home
-* [Home](https://github.com/AliAhmed205/API-2324/wiki)
+* [Home](https://github.com/AliAhmed205/Sync-Streaming/wiki/Syninc-Streaming)
 
 ### <img width="5%" src="https://github.com/AliAhmed205/API-2324/assets/118130116/3719d39f-1cbf-4352-a16a-e16de06fe970"> Week 1 
 
