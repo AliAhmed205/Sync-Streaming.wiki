@@ -1,7 +1,7 @@
 # <img width="2.5%" src="https://github.com/AliAhmed205/API-2324/assets/118130116/132410b6-8f91-487f-927c-de3d619b3f22"> MovieDB 
 
 <p>
-I decided to integrate The Movie Database (TMDB) API into my project due to its comprehensive database and strong international focus. TMDB's extensive collection of movie and TV data, coupled with its user-friendly interface, makes it an ideal choice for providing rich metadata and imagery for my application. Additionally, TMDB's active community and reliable platform provide assurance that the data accessed through the API is accurate and up-to-date. Its versatility in supporting multiple languages and its widespread use across 180 countries further solidified my decision, as it ensures that my project can cater to a diverse global audience. Overall, TMDB's combination of robust features, global reach, and trusted reputation made it the perfect API solution for my project's needs.</p> 
+I chose to use The Movie Database (TMDB) API for my project because of its huge, internationally focused collection of movie and TV data. TMDB’s rich metadata, easy-to-use interface, and active community ensure reliable, up-to-date info. Plus, its support for multiple languages and presence in over 180 countries makes it perfect for a diverse audience. TMDB’s features and global reach make it the ideal fit for my project.
 <img width="1510" alt="Scherm­afbeelding 2024-04-23 om 01 26 01" src="https://github.com/AliAhmed205/API-2324/assets/118130116/6dba86a7-bbde-499b-977b-e52ee6dfb811">
 
 
